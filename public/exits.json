@@ -129,11 +129,6 @@
         "Help me write a short note to the contacts who need my new address — and be honest that some mail will keep arriving at Gmail for months, so don''t close it on day one."
       ],
       "live": {
-        "tosdr": {
-          "name": "Google",
-          "rating": "E",
-          "url": "https://tosdr.org/en/service/217"
-        },
         "justdeleteme": {
           "url": "https://www.google.com/settings/datatools",
           "difficulty": "easy",
@@ -512,13 +507,7 @@
         "Switching engines doesn't erase my past data — help me review and delete my Google search history first.",
         "Set me a one-week \"search diet\": try answering from direct knowledge, Wikipedia, or a specific site's own search before reaching for a general engine — so I'm leaving the habit, not just the brand."
       ],
-      "live": {
-        "tosdr": {
-          "name": "Google",
-          "rating": "E",
-          "url": "https://tosdr.org/en/service/217"
-        }
-      },
+      "live": {},
       "agent_prompt": "I want to exit Google Search. Act as my exit guide.\n\nFirst, help me get my data out:\n- Review and delete your past searches at myactivity.google.com (filter to Search) — or pull the full history via takeout.google.com first.\n- Turn off collection going forward — myactivity.google.com → Web & App Activity → Turn off, and set auto-delete.\n\nSwitch your default engine: help me choose between DuckDuckGo, Startpage, Brave Search, Mojeek based on my situation — ask me what matters before recommending.\n\nBefore we pick an engine, interview me: is this my browser's default search, do I need strong image/video results, and how much result quality am I willing to trade for privacy?\nSwitching engines doesn't erase my past data — help me review and delete my Google search history first.\nSet me a one-week \"search diet\": try answering from direct knowledge, Wikipedia, or a specific site's own search before reaching for a general engine — so I'm leaving the habit, not just the brand.\n\nGo step by step. One thing at a time. I want to actually finish this."
     },
     {
@@ -597,11 +586,6 @@
         "Suggest ways to break the habit of mindless scrolling through menus without a clear target."
       ],
       "live": {
-        "tosdr": {
-          "name": "Netflix",
-          "rating": "D",
-          "url": "https://tosdr.org/en/service/185"
-        },
         "justdeleteme": {
           "url": "https://support.netflix.com/en/node/407",
           "difficulty": "impossible",
@@ -713,13 +697,7 @@
         "Draft a message to friends explaining I'm taking a break from TikTok, without sounding preachy.",
         "If I'm using TikTok for news or niche hobbies, help me find RSS feeds or newsletters that serve that need without the algorithmic manipulation."
       ],
-      "live": {
-        "tosdr": {
-          "name": "TikTok",
-          "rating": "E",
-          "url": "https://tosdr.org/en/service/1448"
-        }
-      },
+      "live": {},
       "agent_prompt": "I want to exit TikTok. Act as my exit guide.\n\nFirst, help me get my data out:\n- Export your data — Settings and privacy → Account → Download your data.\n- Export your drafts — There is no bulk export for drafts; screenshot or screen-record before deletion.\n\nSwitch — knowing that nothing replaces the dopamine drip, which is the point: help me choose between PeerTube, Nothing based on my situation — ask me what matters before recommending.\n\nAsk me what I usually scroll for (humor, tutorials, politics) so I can find non-algorithmic replacements.\nHelp me break the habit of mindless scrolling. Suggest a 3-day \"dopamine detox\" plan for my phone.\nDraft a message to friends explaining I'm taking a break from TikTok, without sounding preachy.\nIf I'm using TikTok for news or niche hobbies, help me find RSS feeds or newsletters that serve that need without the algorithmic manipulation.\n\nGo step by step. One thing at a time. I want to actually finish this."
     },
     {
@@ -808,11 +786,6 @@
         "Help me decide between Signal, SimpleX and Session based on who I actually talk to."
       ],
       "live": {
-        "tosdr": {
-          "name": "WhatsApp",
-          "rating": "E",
-          "url": "https://tosdr.org/en/service/198"
-        },
         "justdeleteme": {
           "url": "https://www.whatsapp.com/faq/search/?q=how%20do%20I%20delete%20my%20account?&p=desktop",
           "difficulty": "medium",
